@@ -136,3 +136,6 @@ The developed system creates a cost-effective platform designed specifically to 
 * Enhancing the obstacle detection system to detect several types of obstacles would lead to more precise guidance.
 * Custom Bangla language models should be developed for better natural and dialect-aware speech output.
 * Future development will concentrate on creating a portable small version of the device alongside making it easily wearable.
+
+## Conclusion
+The primary work of this project involved developing user-robot interface communication tools by using TTS technologies and Bangla NLP systems. To achieve the requirements the voice interface needed both natural accuracy alongside quick reliable performance. Our solution meets the needs of blind users in Bangladesh thanks to optimized models and tailored speech training and considerate implementation methods. Through its development the project achieves two main goals: solving technological difficulties as well as improving accessibility safety in public spaces for blind users.
